@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>Bizim Hikayemiz ❤️</title>
+<style>
+body {
+    margin:0;
+    font-family: Arial;
+    background: linear-gradient(to right, #ff9a9e, #fad0c4);
+    text-align:center;
+    color:white;
+}
+.container {
+    padding:50px;
+}
+img {
+    width:250px;
+    border-radius:20px;
+    margin:10px;
+}
+button {
+    padding:15px 25px;
+    font-size:18px;
+    border:none;
+    border-radius:10px;
+    background:#ff4d6d;
+    color:white;
+    cursor:pointer;
+}
+.hidden {
+    display:none;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+    <h1>❤️ Sadece Senin İçin ❤️</h1>
+    <p>Bu siteyi açan kişi benim en özelimdir...</p>
+
+```
+<button onclick="showContent()">Sürprizi Aç 🎁</button>
+
+<div id="content" class="hidden">
+    <h2>Bizim Anılarımız</h2>
+    
+    <!-- FOTOĞRAFLARI BURAYA KOY -->
+    <img src="foto1.jpg">
+    <img src="foto2.jpg">
+    <img src="foto3.jpg">
+
+    <h2>Sana Bir Mesajım Var</h2>
+    <p>
+    Seninle geçen her an hayatımın en güzel kısmı.  
+    Gülüşün, bakışın, her şeyin benim için çok değerli.  
+    İyi ki varsın ❤️
+    </p>
+
+    <button onclick="showSecret()">Son Sürpriz 💌</button>
+
+    <div id="secret" class="hidden">
+        <h2>Seni Çok Seviyorum ❤️</h2>
+    </div>
+</div>
+```
+
+</div>
+
+<script>
+function showContent() {
+    document.getElementById("content").style.display = "block";
+}
+function showSecret() {
+    document.getElementById("secret").style.display = "block";
+}
+</script>
+
+</body>
+</html>
